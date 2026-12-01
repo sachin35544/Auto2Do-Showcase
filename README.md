@@ -51,7 +51,7 @@ Workflow definitions and credentials are stored locally as JSON. **Local-first d
 
 ## Releases
 
-**[Open Auto2Do Releases and APK downloads](https://github.com/sachin35544/Auto2Do/releases)**
+**[Open Auto2Do Releases and APK downloads](https://github.com/sachin35544/Auto2Do-Showcase/releases)**
 
 Download the APK from the release assets when a build is published. No release is currently assumed by this README; the Releases page is the canonical download location.
 
