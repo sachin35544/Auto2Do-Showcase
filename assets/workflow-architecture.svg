@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Auto2Do workflow architecture</title>
+  <desc id="desc">A trigger enters the workflow engine, which routes to conditional branches and integrations, with results shown in the execution log.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1B2A"/><stop offset="1" stop-color="#141414"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#26384B" stop-opacity=".9"/><stop offset="1" stop-color="#1A2332" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF0040"/><stop offset="1" stop-color="#BE0034"/></linearGradient>
+    <filter id="soft" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)" stroke="#37474F" stroke-opacity=".75"/>
+  <g opacity=".42" stroke="#78909C" stroke-width="2" fill="none">
+    <path d="M210 180H280"/><path d="M470 180H535"/><path d="M690 180H752V103H810"/><path d="M752 180V257H810"/><path d="M1010 103H1050V180H1090"/><path d="M1010 257H1050V180"/>
+  </g>
+  <g fill="#FF0040"><circle cx="280" cy="180" r="4"/><circle cx="535" cy="180" r="4"/><circle cx="752" cy="180" r="4"/><circle cx="1050" cy="180" r="4"/></g>
+  <g>
+    <rect x="48" y="132" width="162" height="96" rx="16" fill="url(#glass)" stroke="#00BFA5" stroke-opacity=".8"/>
+    <circle cx="78" cy="166" r="10" fill="#00BFA5"/><text x="101" y="171" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="18" font-weight="700">TRIGGER</text><text x="68" y="204" fill="#B0BEC5" font-family="Arial,sans-serif" font-size="13">Start the workflow</text>
+    <g filter="url(#soft)" opacity=".25"><rect x="280" y="112" width="190" height="136" rx="19" fill="#FF0040"/></g>
+    <rect x="280" y="112" width="190" height="136" rx="16" fill="url(#glass)" stroke="#FF0040" stroke-width="1.5"/>
+    <rect x="303" y="136" width="35" height="35" rx="10" fill="url(#accent)"/><path d="M313 154h15m-7-7v14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/><text x="349" y="158" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="18" font-weight="700">GRAPH ENGINE</text><text x="303" y="197" fill="#B0BEC5" font-family="Arial,sans-serif" font-size="13">Traverse · resolve · route</text><text x="303" y="218" fill="#78909C" font-family="Arial,sans-serif" font-size="12">WorkflowEngine</text>
+    <rect x="535" y="132" width="155" height="96" rx="16" fill="url(#glass)" stroke="#FFCA28" stroke-opacity=".8"/>
+    <path d="M562 154l15 0 10 16-10 16h-15l-10-16z" fill="#FFCA28"/><text x="597" y="171" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700">IF / ELSE</text><text x="558" y="204" fill="#B0BEC5" font-family="Arial,sans-serif" font-size="13">Conditional branch</text>
+    <rect x="810" y="62" width="200" height="82" rx="15" fill="url(#glass)" stroke="#64B5F6" stroke-opacity=".8"/><circle cx="840" cy="94" r="9" fill="#64B5F6"/><text x="861" y="100" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700">INTEGRATIONS</text><text x="832" y="125" fill="#B0BEC5" font-family="Arial,sans-serif" font-size="13">AI · Google · HTTP · more</text>
+    <rect x="810" y="216" width="200" height="82" rx="15" fill="url(#glass)" stroke="#00BFA5" stroke-opacity=".8"/><circle cx="840" cy="248" r="9" fill="#00BFA5"/><text x="861" y="254" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700">LOCAL ACTIONS</text><text x="832" y="279" fill="#B0BEC5" font-family="Arial,sans-serif" font-size="13">Files · JavaScript · Wait</text>
+    <rect x="1090" y="132" width="82" height="96" rx="15" fill="url(#glass)" stroke="#4CAF50" stroke-opacity=".9"/><path d="M1111 178l10 10 22-25" fill="none" stroke="#4CAF50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="1101" y="211" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="11" font-weight="700">LOG</text>
+  </g>
+  <text x="48" y="35" fill="#90A4AE" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">EXECUTION PIPELINE</text>
+</svg>
