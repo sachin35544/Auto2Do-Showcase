@@ -1,137 +1,220 @@
 <div align="center">
-
-# Auto2Do
-
-### Visual Workflow Automation for Android
-
-Build, connect, schedule, and run workflows from a mobile canvas.
-
-[![Flutter](https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart&logoColor=white)](https://dart.dev/)
-[![Kotlin](https://img.shields.io/badge/Kotlin-Android%20Integration-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://www.android.com/)
-[![License](https://img.shields.io/badge/License-See%20Repository-lightgrey)](LICENSE)
-
-[**⬇ Download APK**](https://github.com/sachin35544/Auto2Do/releases/latest/download/Auto2Do.apk) · [All Releases](https://github.com/sachin35544/Auto2Do/releases/latest)
-
+  <img src="assets/readme-hero.svg" alt="Auto2Do — visual workflow automation" width="100%" />
+  <h1>Auto2Do</h1>
+  <p><strong>Build. Connect. Automate.</strong></p>
+  <p>A mobile-first, node-based workflow automation app for Android.</p>
+  <p>
+    <a href="https://github.com/sachin35544/Auto2Do/releases"><img src="https://img.shields.io/badge/Android-Release%20APK-FF0040?style=for-the-badge&logo=android&logoColor=white" alt="Android release APK" /></a>
+    <img src="https://img.shields.io/badge/Flutter-Framework-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+    <img src="https://img.shields.io/badge/Dart-3.8.1+-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+    <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  </p>
+  <p>
+    <a href="#highlights">Highlights</a> ·
+    <a href="#screenshots">Screenshots</a> ·
+    <a href="#how-it-works">Architecture</a> ·
+    <a href="#tech-stack">Tech Stack</a> ·
+    <a href="#security-and-limitations">Security</a>
+  </p>
 </div>
 
 ---
 
+<table>
+  <tr>
+    <td width="50%">
+      <strong>🧩 Visual workflow builder</strong><br />
+      Create automations by connecting configurable nodes on a pan-and-zoom canvas.
+    </td>
+    <td width="50%">
+      <strong>⚡ On-device orchestration</strong><br />
+      Save workflow definitions locally and execute them with a graph-based engine.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>🔌 Connected services</strong><br />
+      Integrate HTTP, AI endpoints, Google services, Facebook Graph, and local files.
+    </td>
+    <td width="50%">
+      <strong>⏱️ Flexible scheduling</strong><br />
+      Configure one-time, interval, daily, or selected-weekday runs on Android.
+    </td>
+  </tr>
+</table>
+
 ## Overview
 
-**Auto2Do** is an Android-focused, Flutter-based workflow automation app. It lets users create automations by connecting visual nodes on a pan-and-zoom canvas, run workflows manually, inspect execution logs, and schedule workflows to run in the background.
+Auto2Do brings visual workflow automation to Android. Build a flow on a custom node canvas, connect actions, pass data between steps, add conditional branches, and run or schedule the workflow from your device.
 
-Workflow definitions and credentials are stored locally as JSON. Individual workflows can still connect to online services such as Google APIs, AI endpoints, and the Facebook Graph API, so local-first storage does not mean every workflow runs offline.
+Workflow definitions and credentials are stored locally as JSON. **Local-first describes the editor and local persistence—not every execution:** integrations such as AI, Google APIs, Facebook Graph, and generic HTTP requests require a network connection and configured credentials.
+
+## Releases
+
+**[Open Auto2Do Releases and APK downloads](https://github.com/sachin35544/Auto2Do/releases)**
+
+Download the APK from the release assets when a build is published. No release is currently assumed by this README; the Releases page is the canonical download location.
 
 ## Screenshots
 
-Add the app screenshots to a `screenshots/` folder using these filenames:
+The repository analysis did not find committed app screenshots, so this README does not use mock screenshots. Capture these six screens from a running build and add them to `screenshots/`: **workflow canvas**, **node picker**, **node configuration**, **execution log**, **workflow list**, and **Credential Vault**. Keep credentials, tokens, email addresses, and personal data out of every capture.
 
-| Workflow Canvas | Node Configuration |
-|:---:|:---:|
-| ![Workflow Canvas](screenshots/workflow-canvas.png) | ![Node Configuration](screenshots/node-configuration.png) |
+<div align="center">
+  <sub>Real app screenshots can be added here when captured.</sub>
+</div>
 
-| Execution Log | Workflow Scheduling |
-|:---:|:---:|
-| ![Execution Log](screenshots/execution-log.png) | ![Workflow Scheduling](screenshots/workflow-scheduling.png) |
+<!-- Screenshot gallery template — uncomment after adding the real image files.
+<table>
+  <tr>
+    <td><img src="screenshots/workflow-canvas.png" width="260" alt="Workflow canvas" /></td>
+    <td><img src="screenshots/node-picker.png" width="260" alt="Node picker" /></td>
+    <td><img src="screenshots/node-configuration.png" width="260" alt="Node configuration" /></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/execution-log.png" width="260" alt="Execution log" /></td>
+    <td><img src="screenshots/workflow-list.png" width="260" alt="Workflow list" /></td>
+    <td><img src="screenshots/credential-vault.png" width="260" alt="Credential Vault" /></td>
+  </tr>
+</table>
+-->
 
-## Features
+## Highlights
 
-- **Visual workflow builder** — Create and connect draggable nodes with canvas zoom, pan, branching wires, and execution status indicators.
-- **Workflow management** — Create, edit, save, rename, delete, import, and export workflow definitions as JSON.
-- **Workflow execution** — Run workflows manually and inspect per-node results in the execution log.
-- **Conditional logic** — Use IF conditions, branching ports, fan-out/fan-in inputs, and outputs from earlier nodes.
-- **Dynamic expressions** — Pass previous node outputs into later configurations using `{{ ... }}` expressions.
-- **Background scheduling** — Configure one-time, interval, daily, or selected-weekday runs with Android background services, alarms, and notifications.
-- **API and service integrations** — Configure Google Sheets, Drive, YouTube, Gmail, Facebook Graph, generic HTTP, and AI chat-completions requests.
-- **JavaScript and utility nodes** — Run JavaScript through the app's QuickJS bridge and use wait, condition, and local file/folder nodes.
-- **Credential vault** — View masked credentials and disconnect or remove saved integrations.
-- **Import and export** — Import workflow JSON from a file or pasted content; exported configuration filters keys matching sensitive-name patterns.
-- **Home-screen shortcut** — Pin a workflow to an Android home-screen widget.
+<details open>
+  <summary><strong>Canvas and workflow editing</strong></summary>
 
-> **Coming Soon:** The Node Store screen is currently a placeholder and does not provide a working node marketplace.
+  - Custom pan-and-zoom canvas with draggable nodes and connectable ports.
+  - Custom-painted grid and cubic Bézier connection wires with arrowheads.
+  - Conditional `IF` nodes with separate true and false branches.
+  - Create, edit, save, rename, import, export, and delete workflows.
+  - Per-node execution state displayed directly on the canvas.
+</details>
 
-## Engineering Highlights
+<details>
+  <summary><strong>Workflow execution</strong></summary>
 
-- **Custom graph editor:** Built a pan-and-zoom canvas with custom-painted Bezier connection wires, draggable nodes, branching ports, and live execution states.
-- **Graph execution engine:** Implemented node traversal, conditional routing, fan-out/fan-in payload handling, shared output context, and `{{ ... }}` template resolution.
-- **Android background scheduling:** Used a foreground service, one-shot smart-sleep timer, Android alarms, and local notifications instead of continuous minute-by-minute polling.
-- **JavaScript execution bridge:** Reused a JavaScript sandbox instance and serialized evaluations through a future queue.
-- **Local JSON persistence:** Created workflow and credential storage abstractions with a web in-memory fallback.
-- **Workflow portability:** Added JSON import/export and filtering of credential-like configuration keys during export.
+  - Graph-based execution with fan-out connections and merged upstream inputs.
+  - Shared output context so later nodes can use earlier node results.
+  - `{{ ... }}` expressions for inserting previous-node output into configuration fields.
+  - Conditional routing, execution results, and an expandable run log.
+  - JavaScript execution through the QuickJS-backed Flutter/Android integration.
+</details>
 
-## Tech Stack
+<details>
+  <summary><strong>Integrations and automation nodes</strong></summary>
+
+  - Wait, condition, JavaScript, AI chat-completions, and generic HTTP nodes.
+  - Google Drive, Google Sheets, Gmail, and YouTube integrations.
+  - Facebook Graph API integration.
+  - Local file and folder inspection.
+  - Import/export workflow JSON, with export-time filtering for configuration keys whose names resemble credentials or tokens.
+</details>
+
+<details>
+  <summary><strong>Android scheduling and utilities</strong></summary>
+
+  - One-time, interval, daily, and selected-weekday schedules.
+  - Android background service, alarm scheduling, and local notifications.
+  - Home-screen workflow widget with a workflow shortcut/action.
+  - Local JSON workflow and credential persistence.
+  - Credential Vault UI with masked values and disconnect/removal controls.
+</details>
+
+## How it works
+
+<img src="assets/workflow-architecture.svg" alt="Auto2Do workflow architecture: trigger, graph engine, integrations, and execution log" width="100%" />
+
+1. **Design:** `CanvasScreen` displays the graph and sends editing operations to `CanvasState`.
+2. **Save:** `CanvasState` serializes workflow data through `WorkflowDb` and `StorageHelper` as local JSON.
+3. **Execute:** `WorkflowEngine` traverses connections, resolves `{{ ... }}` expressions, and passes outputs to downstream nodes.
+4. **Branch:** `IfConditionNode` selects the true or false output path.
+5. **Integrate:** Node implementations perform the configured local or network operation and return a `NodeResult`.
+6. **Inspect:** Execution results and node states are surfaced in the run log and on the canvas.
+7. **Schedule:** Android alarms and a foreground service coordinate scheduled workflow execution and notifications; actual timing remains subject to Android and device background restrictions.
+
+## Engineering highlights
+
+- **Custom graph editor:** Built a transformed canvas with gesture handling, draggable node cards, custom grid painting, Bézier wires, arrowheads, and branch ports.
+- **Graph execution engine:** Implemented connected-node traversal, conditional routing, fan-out/fan-in payload handling, shared output context, and template substitution.
+- **Serialized JavaScript runtime:** Reuses a JavaScript sandbox instance and queues evaluations to avoid overlapping executions.
+- **Event-driven scheduling:** Plans the next wake-up using stored schedule data rather than relying on continuous minute-by-minute polling.
+- **Android integration:** Connects Flutter workflows to Android background services, alarms, notifications, and home-screen widget functionality.
+- **Workflow portability:** Supports JSON import/export and filters credential-like configuration keys during export.
+- **OAuth lifecycle handling:** Google authentication helpers check token expiry around Google-node execution and attempt refresh when required.
+
+## Tech stack
 
 | Area | Technologies |
-|---|---|
-| App & UI | Flutter, Dart, Material UI |
-| Android integration | Kotlin, Android SDK, Kotlin Gradle DSL |
-| State management | Flutter `ChangeNotifier` and `CanvasState` |
-| Workflow storage | JSON files, `StorageHelper`, `WorkflowDb` |
+|:---|:---|
+| Mobile app | Flutter, Dart `^3.8.1` |
+| Android integration | Kotlin, Android SDK, Gradle Kotlin DSL, Java/Kotlin 11 compatibility |
+| Minimum Android version | Android 8.0 (API 26) |
+| Target Android SDK | 36 |
+| Canvas and state | Flutter widgets, `CustomPainter`, `ChangeNotifier` (`CanvasState`) |
+| Local persistence | JSON files, `StorageHelper`, `WorkflowDb`, `shared_preferences` |
 | JavaScript runtime | `javascript_flutter`, `javascript_android` (QuickJS bridge) |
-| Background execution | `flutter_background_service`, `android_alarm_manager_plus` |
-| Notifications & widgets | `flutter_local_notifications`, `home_widget` |
-| Integrations | Google Sign-In, Google APIs, Facebook Graph API, HTTP, WebView |
+| Scheduling | `flutter_background_service`, `android_alarm_manager_plus`, `flutter_local_notifications` |
+| Authentication and integrations | `google_sign_in`, `flutter_facebook_auth`, `googleapis_auth`, HTTP APIs |
+| Android utilities | `file_picker`, `permission_handler`, `home_widget`, `path_provider`, `url_launcher`, `webview_flutter`, `flutter_web_auth_2` |
 
-**Android requirements:** Minimum SDK 26 · Target SDK 36 · Java/Kotlin compatibility 11  
-**Dart SDK constraint:** `^3.8.1`
-
-## How It Works
-
-1. `CanvasScreen` displays the workflow graph and sends editing actions to `CanvasState`.
-2. `CanvasState` manages nodes, edges, workflow state, and persistence through `WorkflowDb` and `StorageHelper`.
-3. `WorkflowEngine` traverses connected nodes, resolves expressions, routes conditional branches, and passes outputs to downstream nodes.
-4. Node implementations execute integrations and return `NodeResult` values for the engine and execution log.
-5. Scheduled workflows are coordinated through Android background services, alarms, and local notifications.
-
-## Project Structure
+## Project structure
 
 ```text
 lib/
-├── main.dart                # App startup and configuration
-├── engine/                  # Node execution, scheduling, background service
-├── models/                  # Workflow, node, edge, and credential models
-├── state/                   # Canvas graph state and workflow coordination
-├── storage/                 # JSON storage and workflow/credential facades
+├── main.dart                  # App startup and Flutter configuration
+├── engine/                    # Node implementations, graph execution, scheduling
+├── models/                    # Workflow, node, edge, and credential models
+├── state/                     # Canvas state, editing, persistence coordination
+├── storage/                   # JSON storage abstraction and data facades
 ├── ui/
-│   ├── screens/             # Onboarding, canvas, workflows, vault, app info
-│   ├── sheets/              # Node picker and configuration interfaces
-│   ├── widgets/              # Node cards and interaction controls
-│   ├── painters/             # Canvas grid and connection wires
-│   └── panels/               # Workflow execution log
-└── utils/                   # Auth, permissions, widgets, notifications
+│   ├── screens/               # Onboarding, canvas, workflows, vault, app info
+│   ├── sheets/                # Node picker and node configuration
+│   ├── widgets/               # Workflow node cards and controls
+│   ├── painters/               # Canvas grid and connection wires
+│   └── panels/                # Execution log interface
+└── utils/                     # OAuth, permissions, widget and notification helpers
 
-android/                     # Native Android integration and resources
-assets/                      # App artwork
-test/                        # Flutter widget smoke test
+android/
+└── app/                       # Manifest, Kotlin integration, widget and resources
+
+assets/                        # App artwork and supporting assets
+test/                           # Flutter widget smoke test
 ```
 
-## Important Notes
+## Platform requirements
 
-- **Credential storage:** Credentials are currently stored as plaintext JSON on-device. The vault masks values in the UI, but this is not encryption or secure storage. Do not store sensitive production credentials in the app in its current state.
-- **Network access:** Google, AI, Facebook, and other online integrations require internet access and correctly configured credentials. Local workflow storage does not make these services available offline.
-- **Release signing:** Configure a proper Android release signing key before distributing a production APK. The current Gradle release configuration uses the debug signing configuration and should be corrected before production release.
-- **Testing:** The repository currently includes a basic Flutter widget smoke test; comprehensive workflow-engine and integration test coverage is not represented.
-- **Node Store:** The Node Store is a coming-soon placeholder, not a functional marketplace.
+- Android 8.0 (API 26) or later.
+- Android permissions and alarm access may be required for particular workflow nodes or schedules.
+- Network access and correctly configured credentials are required for online integrations.
+- Background execution can vary by Android version and device manufacturer.
 
-## Source Code Access
+## Security and limitations
 
-This repository is intended as a project showcase. For a code walkthrough or read-only source access, please contact the developer.
+> **Important: the Credential Vault currently masks values in the UI, but the inspected storage layer writes credential data as plaintext JSON. UI masking is not encryption.** Do not use the current vault as secure storage for production secrets until an encrypted, platform-backed storage solution is implemented.
 
-## License
+- The project analysis also identified hardcoded OAuth-sensitive material and OAuth debug logging in source files. Remove exposed secrets from source, rotate/revoke them where appropriate, and remove sensitive request details from logs before distributing the project.
+- Local workflow storage does not make cloud integrations offline. AI, Google, Facebook, and generic HTTP nodes need network access.
+- Android background work is subject to OS permissions, battery management, and manufacturer-specific restrictions; exact execution time is not guaranteed on every device.
+- The Node Store is a **Coming Soon** placeholder. The node download progress UI is simulated; it is not a functioning marketplace or package downloader.
+- Some Google Sheets operation paths return success-shaped data without performing the corresponding remote mutation. Verify the exact operation before relying on it.
+- Facebook Graph media operations require a public media URL; local device file paths are not accepted by the described implementation.
+- The About screen contains a developer-only token-expiry control that should be removed from production builds.
+- Current automated test coverage is limited to a widget smoke test; it does not establish comprehensive workflow-engine or integration correctness.
 
-The project includes an MIT license. See [`LICENSE`](LICENSE) for the license text.
+## Source code access
+
+This repository contains the project source. For a guided code walkthrough, architecture discussion, or read-only project review, use the contact links below.
+
+## Contact
+
+<div align="center">
+  <a href="mailto:sachinkumawat.n@gmail.com"><img src="https://img.shields.io/badge/Email-sachinkumawat.n%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sachin" /></a>
+  <a href="https://github.com/sachin35544"><img src="https://img.shields.io/badge/GitHub-sachin35544-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Sachin" /></a>
+  <p><strong>Sachin Kumawat</strong></p>
+</div>
 
 ---
 
 <div align="center">
-
-## Contact
-
-[![Email](https://img.shields.io/badge/Email-sachinkumawat.n%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:sachinkumawat.n@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-sachin35544-181717?style=flat&logo=github&logoColor=white)](https://github.com/sachin35544)
-
-**Built by Sachin Kumawat**
-
+  <sub>Built with Flutter · Designed for Android · Powered by workflows</sub>
 </div>
