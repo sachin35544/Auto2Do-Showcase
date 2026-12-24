@@ -1,104 +1,96 @@
 <p align="center">
-  <img src="assets/logo.webp" alt="Auto2Do app icon" width="84" />
+  <a href="https://github.com/sachin35544">
+    <picture>
+      <source media="(max-width: 560px)" srcset="assets/auto2do-compact.svg" />
+      <img src="assets/auto2do.svg" width="100%" alt="Auto2Do — Sachin Kumawat · Dart · Kotlin · Flutter" />
+    </picture>
+  </a>
 </p>
 
-<h1 align="center">Auto2Do</h1>
+<p align="center"><strong>Visual workflow automation for Android</strong></p>
 
 <p align="center">
-  <strong>Visual workflow automation for Android</strong><br />
-  <a href="https://github.com/sachin35544">SK Tech Studio</a>
-</p>
-
-<p align="center">
-  <strong>57 MB</strong> APK &nbsp; · &nbsp; <strong>Android 8.0+</strong> &nbsp; · &nbsp;
-  <a href="https://github.com/sachin35544/Auto2Do-Showcase/releases/tag/apks"><img src="https://img.shields.io/github/downloads/sachin35544/Auto2Do-Showcase/apks/app-release.apk?label=Downloads&amp;displayAssetName=false&amp;style=flat-square&amp;labelColor=30363d&amp;color=FF0040" alt="APK download count" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sachin35544/Auto2Do-Showcase/releases/download/apks/app-release.apk"><img src="assets/download.svg" width="540" alt="Download Auto2Do APK directly" /></a>
-  <br />
-  <a href="https://auto2do.netlify.app/">Official website</a>
+  <strong>57 MB</strong> &nbsp;·&nbsp; <strong>Android 8.0+</strong> &nbsp;·&nbsp;
+  <a href="https://github.com/sachin35544/Auto2Do-Showcase/releases/tag/apks"><img src="https://img.shields.io/github/downloads/sachin35544/Auto2Do-Showcase/apks/app-release.apk?label=Downloads&amp;displayAssetName=false&amp;style=flat-square&amp;labelColor=30363d&amp;color=2878ba" alt="APK downloads" align="absmiddle" /></a>
 </p>
 
 <p align="center">
-  <img src="screenshots/preview.gif" width="540" alt="Scrolling preview of five Auto2Do screenshots: workflow canvas, available nodes, Credential Vault, workflow list and menu" />
+  <a href="https://github.com/sachin35544/Auto2Do-Showcase/releases/download/apks/app-release.apk">
+    <picture>
+      <source media="(max-width: 560px)" srcset="assets/download-compact.svg" />
+      <img src="assets/download.svg" width="100%" alt="Download APK — 57 MB" />
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  <sub>Open screenshots: </sub>
-  <a href="screenshots/screenshot-1.webp">Canvas</a> ·
-  <a href="screenshots/screenshot-2.webp">Nodes</a> ·
-  <a href="screenshots/screenshot-3.webp">Credentials</a> ·
-  <a href="screenshots/screenshot-4.webp">Workflows</a> ·
-  <a href="screenshots/screenshot-5.webp">Menu</a>
-</p>
+<p align="center"><a href="https://auto2do.netlify.app/">Official website</a> &nbsp;·&nbsp; <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp; <a href="mailto:sachinkumawat.n@gmail.com">Contact developer</a></p>
+
+<pre><a href="screenshots/screenshot-1.webp"><img src="screenshots/screenshot-1.webp" width="214" alt="Visual workflow canvas" /></a>  <a href="screenshots/screenshot-2.webp"><img src="screenshots/screenshot-2.webp" width="214" alt="Available integration nodes" /></a>  <a href="screenshots/screenshot-3.webp"><img src="screenshots/screenshot-3.webp" width="214" alt="Credential management" /></a>  <a href="screenshots/screenshot-4.webp"><img src="screenshots/screenshot-4.webp" width="214" alt="Saved workflows" /></a>  <a href="screenshots/screenshot-5.webp"><img src="screenshots/screenshot-5.webp" width="214" alt="Navigation menu" /></a></pre>
+
+<p align="right"><a href="screenshots/">View all 5 screenshots →</a></p>
 
 ## About this app
 
-Auto2Do brings visual, node-based automation to Android. Build workflows by connecting actions, triggers and conditions on a pan-and-zoom canvas. Automate repetitive tasks using local files, AI and connected services, without needing to host a workflow server of your own.
+Auto2Do is a mobile-first automation platform that lets users build, connect and execute workflows directly on Android. Create automations with a drag-and-drop node editor, pass outputs between actions, configure conditions and schedule recurring tasks from your phone.
 
-Create a workflow from scratch or import a ready-made JSON recipe from the official Auto2Do website. Run it manually, set a schedule, or pin a workflow to your Android home screen for quick access.
+- **Visual builder** — pan, zoom, connect nodes and inspect execution results.
+- **Flexible execution** — manual runs, conditional branching, background schedules and notifications.
+- **Connected services** — AI, HTTP, JavaScript, Google Sheets, Drive, YouTube, Gmail, Meta Graph API and local files.
+- **Workflow management** — local JSON storage, import/export, credential management and home-screen widgets.
 
-### Key features
+[Explore workflow templates](https://auto2do.netlify.app/workflows) · [API setup guides](https://auto2do.netlify.app/credentials)
 
-- **Visual workflow builder:** Drag, connect and configure nodes, with conditional branches and data passed between steps.
-- **Execution engine:** Run connected actions, reference earlier node outputs with `{{ ... }}` expressions and inspect per-node results in execution logs.
-- **Flexible scheduling:** One-time, interval, daily and selected-weekday triggers, with Android background execution and notifications.
-- **Workflow management:** Create, edit, rename, save, import and export workflows as JSON.
-- **Credential Vault:** Manage integration credentials and remove saved accounts; sensitive values are masked in the interface.
-- **Local-first design:** Workflow definitions remain on the device; connected services use the internet when required.
+## Tech stack
 
-### Supported nodes & integrations
+| Area | Technology |
+| :--- | :--- |
+| Languages | Dart, Kotlin |
+| Framework | Flutter · Dart SDK ^3.8.1 |
+| Android | SDK 26–36 · Gradle Kotlin DSL |
+| UI & state | CustomPainter · ChangeNotifier |
+| Engine | Custom graph executor · QuickJS |
+| Persistence | Local JSON files · SharedPreferences |
+| Integrations | REST APIs · OAuth 2.0 |
+| Scheduling | Android alarms · Background service · Local notifications |
 
-| Category | Nodes and services |
-| --- | --- |
-| Flow control | Trigger, Wait, IF Condition |
-| Code & AI | JavaScript, AI chat-completions, HTTP Request |
-| Google services | Google Sheets, Google Drive, YouTube, Gmail |
-| Social | Facebook Graph API / Meta |
-| Device | File / Folder |
+## Engineering highlights
 
-Available operations depend on the node, configuration and service permissions.
+- **Custom graph editor** — draggable nodes, Bézier connections, branching ports, canvas transformations and per-node status.
+- **Workflow execution engine** — graph traversal, fan-out/fan-in, conditional routing, reusable output context and `{{ ... }}` expression resolution.
+- **Background scheduling** — calculates the next execution time with a one-shot timer and Android alarms instead of continuous polling.
+- **Portable workflows** — JSON import/export, credential-like key filtering during export and queued JavaScript evaluations.
 
-### Ready-made workflows
+### Example workflow — automated YouTube uploads
 
-The [Auto2Do website](https://auto2do.netlify.app/) includes workflow recipes and configuration guides for common tasks, including:
+```text
+Local video folder → Google Sheets → JavaScript filter
+        → AI metadata → YouTube upload → Log to Sheets
+```
 
-- **YouTube publishing:** Find pending media, prepare metadata and upload content through a configured workflow.
-- **Instagram posting:** Explore a Meta-based publishing workflow using a publicly reachable media URL.
-- **Gmail automation:** Build email-handling workflows with the available Gmail integration.
-
-Import the JSON recipe, configure the required credentials, review the workflow and run it. Setup guides for AI, Google and Meta integrations are available on the website.
-
-<p align="center">
-  <a href="https://auto2do.netlify.app/"><strong>Explore workflows &amp; setup guides</strong></a>
-</p>
-
-### Built with
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android" />
-</p>
-
-Custom graph execution engine · Local JSON persistence · QuickJS integration · Android background scheduling.
+Find the oldest pending video, generate its title and description using AI, upload it and record the result. The workflow can run on a schedule.
 
 <details>
-  <summary><strong>Compatibility and important notes</strong></summary>
+<summary><strong>Application architecture</strong></summary>
 
-  - Android 8.0 (API 26) or later. Background scheduling depends on Android permissions and device restrictions.
-  - AI, HTTP, Google and Meta nodes require a network connection and valid service credentials.
-  - The current Credential Vault masks values in the interface but does not encrypt stored credentials. Avoid production secrets until encrypted storage is implemented.
-  - Node Store is a coming-soon placeholder.
+```text
+lib/
+├── engine/   # Node operations, execution and scheduling
+├── models/   # Workflow, node, edge and credential models
+├── state/    # Canvas state and editing
+├── storage/  # Local JSON persistence
+├── ui/       # Screens, painters, widgets and execution logs
+└── utils/    # Authentication, permissions and notifications
+android/      # Native integration and build configuration
+```
+
 </details>
 
----
+**Current build notes:** Online integrations require connectivity and credentials. Credentials are stored locally as plaintext JSON with masked values in the UI. Use test credentials. Scheduled execution depends on device permissions and battery restrictions. Node Store is a planned feature.
 
-<p align="center">
-  <strong>Sachin Kumawat · SK Tech Studio</strong><br />
-  <a href="mailto:sachinkumawat.n@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/sachin35544">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://auto2do.netlify.app/">Website</a>
-</p>
+## Developer
+
+**Sachin Kumawat**
+
+Portfolio showcase featuring the Android APK, authentic app screenshots and engineering overview. Source code walkthrough or read-only project access is available on request.
+
+[Email](mailto:sachinkumawat.n@gmail.com) · [GitHub](https://github.com/sachin35544) · [Website](https://auto2do.netlify.app/)
