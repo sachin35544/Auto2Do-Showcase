@@ -1,21 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="76" viewBox="0 0 480 76" role="img" aria-labelledby="t">
-  <title id="t">Download APK</title>
-  <defs>
-    <linearGradient id="fill" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FF285C"/>
-      <stop offset="0.48" stop-color="#FF0040"/>
-      <stop offset="1" stop-color="#C9003C"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect x="4" y="6" width="472" height="66" rx="22" fill="#9B002E" opacity="0.26"/>
-  <rect x="2" y="2" width="476" height="66" rx="22" fill="url(#fill)" stroke="#FF668C" stroke-width="1.2"/>
-  <path d="M24 3H456Q477 3 477 24V33H3V24Q3 3 24 3Z" fill="url(#shine)"/>
-  <g fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(137 21)">
-    <path d="M12 0V18M5 11l7 7 7-7M0 20v7h24v-7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 78" width="840" height="78" role="img" aria-labelledby="title">
+  <title id="title">Download APK</title>
+  <rect x="0" y="0" width="840" height="78" rx="26" fill="#9cceff"/>
+  <g transform="translate(-4 0)" stroke="#102941" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2" fill="none">
+    <path d="M302 23V44M293 35L302 44L311 35M287 46V50Q287 54 291 54H313Q317 54 317 50V46"/>
   </g>
-  <text x="252" y="35" dominant-baseline="middle" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Download APK</text>
+  <text x="447" y="49" text-anchor="middle" fill="#102941" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="29" letter-spacing="-.6">Download APK</text>
 </svg>
